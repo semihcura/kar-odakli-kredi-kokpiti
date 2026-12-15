@@ -1,0 +1,9 @@
+jupyterlab
+pandas
+numpy
+scikit-learn
+lightgbm
+pulp==2.9.0
+streamlit
+python-dotenv
+pyarrow

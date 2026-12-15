@@ -1,0 +1,19 @@
+# gizli bilgiler
+.env
+kaggle.json
+
+# veri (boyut ve lisans nedeniyle repoda yok)
+data/raw/
+data/processed/
+*.parquet
+*.csv.gz
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+
+# keşif defterleri (yerel)
+notebooks/
